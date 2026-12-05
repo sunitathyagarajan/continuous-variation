@@ -22,3 +22,7 @@ An interactive teaching module on Job's method of continuous variation for chemi
 All text is set in Calibri (Carlito as the free fallback); equations are typeset with KaTeX and mhchem.
 
 To change the site, edit these files and push to `main`; GitHub Pages republishes automatically.
+
+## License
+
+These resources are shared under the following Creative Commons License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
